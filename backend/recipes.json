@@ -1,0 +1,328 @@
+[
+  {
+    "name": "Thịt kho tiêu",
+    "required": [
+      "thịt ba rọi"
+    ],
+    "optional": [
+      "tiêu",
+      "hành",
+      "nước mắm"
+    ]
+  },
+  {
+    "name": "Ba rọi rang cháy cạnh",
+    "required": [
+      "thịt ba rọi"
+    ],
+    "optional": [
+      "hành",
+      "tỏi"
+    ]
+  },
+  {
+    "name": "Thịt luộc",
+    "required": [
+      "thịt heo"
+    ],
+    "optional": [
+      "muối"
+    ]
+  },
+  {
+    "name": "Cá kho tộ",
+    "required": [
+      "cá"
+    ],
+    "optional": [
+      "nước mắm",
+      "tiêu",
+      "hành"
+    ]
+  },
+  {
+    "name": "Cá chiên",
+    "required": [
+      "cá"
+    ],
+    "optional": [
+      "muối"
+    ]
+  },
+  {
+    "name": "Canh chua cá",
+    "required": [
+      "cá"
+    ],
+    "optional": [
+      "cà chua",
+      "me",
+      "rau"
+    ]
+  },
+  {
+    "name": "Trứng chiên",
+    "required": [
+      "trứng"
+    ],
+    "optional": [
+      "hành",
+      "tiêu"
+    ]
+  },
+  {
+    "name": "Trứng chiên cà chua",
+    "required": [
+      "trứng",
+      "cà chua"
+    ],
+    "optional": [
+      "hành"
+    ]
+  },
+  {
+    "name": "Trứng luộc",
+    "required": [
+      "trứng"
+    ],
+    "optional": []
+  },
+  {
+    "name": "Rau muống xào tỏi",
+    "required": [
+      "rau muống"
+    ],
+    "optional": [
+      "tỏi"
+    ]
+  },
+  {
+    "name": "Canh rau cải",
+    "required": [
+      "rau cải"
+    ],
+    "optional": [
+      "hành"
+    ]
+  },
+  {
+    "name": "Đậu hũ chiên",
+    "required": [
+      "đậu hũ"
+    ],
+    "optional": [
+      "muối"
+    ]
+  },
+  {
+    "name": "Đậu hũ sốt cà",
+    "required": [
+      "đậu hũ",
+      "cà chua"
+    ],
+    "optional": [
+      "hành"
+    ]
+  },
+  {
+    "name": "Gà kho gừng",
+    "required": [
+      "gà"
+    ],
+    "optional": [
+      "gừng",
+      "nước mắm"
+    ]
+  },
+  {
+    "name": "Gà chiên",
+    "required": [
+      "gà"
+    ],
+    "optional": [
+      "muối"
+    ]
+  },
+  {
+    "name": "Canh gà",
+    "required": [
+      "gà"
+    ],
+    "optional": [
+      "rau"
+    ]
+  },
+  {
+    "name": "Bò xào hành",
+    "required": [
+      "thịt bò"
+    ],
+    "optional": [
+      "hành"
+    ]
+  },
+  {
+    "name": "Bò kho",
+    "required": [
+      "thịt bò"
+    ],
+    "optional": [
+      "cà rốt"
+    ]
+  },
+  {
+    "name": "Bò lúc lắc",
+    "required": [
+      "thịt bò"
+    ],
+    "optional": [
+      "tiêu",
+      "hành"
+    ]
+  },
+  {
+    "name": "Cơm chiên",
+    "required": [
+      "cơm"
+    ],
+    "optional": [
+      "trứng",
+      "hành"
+    ]
+  },
+  {
+    "name": "Cơm chiên trứng",
+    "required": [
+      "cơm",
+      "trứng"
+    ],
+    "optional": [
+      "hành"
+    ]
+  },
+  {
+    "name": "Mì xào",
+    "required": [
+      "mì"
+    ],
+    "optional": [
+      "trứng",
+      "rau"
+    ]
+  },
+  {
+    "name": "Mì trứng",
+    "required": [
+      "mì",
+      "trứng"
+    ],
+    "optional": []
+  },
+  {
+    "name": "Canh bí đỏ",
+    "required": [
+      "bí đỏ"
+    ],
+    "optional": [
+      "hành"
+    ]
+  },
+  {
+    "name": "Canh khoai tây",
+    "required": [
+      "khoai tây"
+    ],
+    "optional": [
+      "hành"
+    ]
+  },
+  {
+    "name": "Khoai tây chiên",
+    "required": [
+      "khoai tây"
+    ],
+    "optional": []
+  },
+  {
+    "name": "Cà chua xào trứng",
+    "required": [
+      "cà chua",
+      "trứng"
+    ],
+    "optional": [
+      "hành"
+    ]
+  },
+  {
+    "name": "Thịt xào rau",
+    "required": [
+      "thịt heo"
+    ],
+    "optional": [
+      "rau"
+    ]
+  },
+  {
+    "name": "Canh thịt bằm",
+    "required": [
+      "thịt bằm"
+    ],
+    "optional": [
+      "hành"
+    ]
+  },
+  {
+    "name": "Cháo thịt",
+    "required": [
+      "gạo",
+      "thịt"
+    ],
+    "optional": [
+      "hành"
+    ]
+  },
+  {
+    "name": "Thịt heo kho khóm",
+    "required": [
+      "thịt heo"
+    ],
+    "optional": [
+      "khóm",
+      "hành",
+      "tiêu",
+      "nước mắm"
+    ]
+  },
+  {
+    "name": "Cá kho khóm",
+    "required": [
+      "cá"
+    ],
+    "optional": [
+      "khóm",
+      "tiêu",
+      "hành"
+    ]
+  },
+  {
+    "name": "Bò xào ớt chuông",
+    "required": [
+      "thịt bò"
+    ],
+    "optional": [
+      "ớt chuông",
+      "hành"
+    ]
+  },
+  {
+    "name": "Heo xào chua ngọt",
+    "required": [
+      "thịt heo"
+    ],
+    "optional": [
+      "khóm",
+      "ớt chuông",
+      "cà chua"
+    ]
+  }
+]
